@@ -1,0 +1,91 @@
+#################################
+# ENV / SECRET
+#################################
+
+.env
+backend/.env
+chatbot_example/.env
+
+#################################
+# NODE.JS
+#################################
+
+backend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+#################################
+# FLUTTER / DART
+#################################
+
+chatbot_example/.dart_tool/
+chatbot_example/build/
+chatbot_example/.flutter-plugins
+chatbot_example/.flutter-plugins-dependencies
+chatbot_example/.packages
+
+#################################
+# ANDROID / IOS BUILD
+#################################
+
+chatbot_example/android/.gradle/
+chatbot_example/android/app/build/
+chatbot_example/ios/Pods/
+chatbot_example/ios/Runner.xcworkspace/
+
+#################################
+# IDE
+#################################
+
+.vscode/
+.idea/
+*.iml
+
+#################################
+# OS FILES
+#################################
+
+.DS_Store
+Thumbs.db
+
+#################################
+# LOG FILES
+#################################
+
+*.log
+logs/
+
+#################################
+# UPLOADS (user uploaded files)
+#################################
+
+backend/uploads/
+
+#################################
+# DATASETS / MODELS
+#################################
+
+merged_dataset/
+merged_dataset.zip
+*.model
+
+#################################
+# CACHE
+#################################
+
+.cache/
+tmp/
+temp/
+
+#################################
+# TEST COVERAGE
+#################################
+
+coverage/
+
+#################################
+# KNIME TEMP
+#################################
+
+knime/.metadata
